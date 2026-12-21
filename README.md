@@ -1,51 +1,81 @@
-# Srishti Sinha — Developer Portfolio
+# Portfolio Website
 
-A personal developer portfolio built to showcase my projects, technical skills, and journey as a Computer Science student.
+A modern, responsive developer portfolio built with Next.js to showcase projects, technical work, and interactive experiences.
 
-🌐 [**Live Portfolio:**](https://portfolio-1wr6mglpl-sri-codes.vercel.app/)
+## Overview
 
-## About
+This project is a personal portfolio website featuring a minimal interface, smooth animations, dedicated project pages, and an AI-powered chat experience.
 
-I'm Srishti Sinha, a Computer Science and Engineering student at KIIT, graduating in 2027. I enjoy building practical software applications, exploring backend engineering, and working with AI-powered integrations.
+It is designed to provide a clean browsing experience while presenting projects, technical skills, and contact information in an organized way.
+
+## Features
+
+- **Home Page** — Minimal landing page with an introduction and navigation.
+- **AI Chat** — Interactive chatbot powered by the Gemini API to answer questions about the portfolio and its projects.
+- **Projects Showcase** — Displays featured and upcoming projects with descriptions and technology details.
+- **Project Detail Pages** — Dedicated pages covering project overviews, features, tech stacks, and architecture diagrams.
+- **Experience & Stack** — Sections showcasing technical skills, tools, and education.
+- **Photography** — Dedicated photography gallery.
+- **Contact Page** — Contact information and a message form.
+- **Responsive Design** — Optimized for desktop and mobile screens.
+- **Animations** — Smooth transitions and interactions using Framer Motion.
 
 ## Tech Stack
 
-- **Languages:** Java, Python, JavaScript, TypeScript, SQL
-- **Frontend:** React.js, Next.js, Tailwind CSS, Framer Motion
-- **Backend:** Spring Boot, FastAPI, REST APIs
-- **Databases:** PostgreSQL, MySQL, Redis, SQLite
-- **AI Integration:** Gemini API, Spring AI, LLM Integration
-- **Tools:** Git, GitHub, Docker, GitHub Actions, Vercel, Render
+| Category | Technologies |
+|---|---|
+| Framework | Next.js |
+| Frontend | React.js, TypeScript |
+| Styling | Tailwind CSS, CSS |
+| Animations | Framer Motion |
+| Icons | Lucide React |
+| AI Integration | Google Gemini API |
+| API Layer | Next.js API Routes |
+| Deployment | Vercel |
+| Version Control | Git, GitHub |
 
-## Featured Projects
+## Project Structure
 
-- **DisputeFlow** — UPI dispute triage and proactive detection engine.
-- **SnapLink** — A full-stack application built with React, FastAPI, Redis, and PostgreSQL.
-- **AutoFlow** — A business automation system with REST APIs, validation, and automated testing.
-- **CertiScan** — A deepfake document detection project.
+```text
+Portfolio/
+├── public/
+│   └── assets/
+├── src/
+│   ├── app/
+│   │   ├── api/
+│   │   │   └── chat/
+│   │   ├── chat/
+│   │   ├── contact/
+│   │   ├── experience/
+│   │   ├── photography/
+│   │   ├── projects/
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   ├── data/
+│   └── lib/
+├── package.json
+└── README.md
+```
 
-## Portfolio Features
+## Getting Started
 
-- Responsive, minimal interface
-- Project showcase and detailed project pages
-- Interactive AI-powered chat experience
-- Contact section
-- Experience and technical stack sections
+### Prerequisites
 
-## Run Locally
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/sriicodes/Portfolio.git
 cd Portfolio
-npm install
-npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
-
-## Connect
-
-- **GitHub:** https://github.com/sriicodes
+Install dependencies
 - **LinkedIn:** https://www.linkedin.com/in/srishtisinha3006/
 - **Email:** srishtiatwork25@gmail.com
 
