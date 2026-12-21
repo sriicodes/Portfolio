@@ -2,7 +2,7 @@
 
 A personal developer portfolio built to showcase my projects, technical skills, and journey as a Computer Science student.
 
-🌐 **Live Portfolio:** Add your Vercel deployment URL here
+🌐 [**Live Portfolio:**](https://portfolio-1wr6mglpl-sri-codes.vercel.app/)
 
 ## About
 
