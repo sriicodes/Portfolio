@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Srishti Sinha — Developer Portfolio
 
-## Getting Started
+A personal developer portfolio built to showcase my projects, technical skills, and journey as a Computer Science student.
 
-First, run the development server:
+🌐 **Live Portfolio:** Add your Vercel deployment URL here
+
+## About
+
+I'm Srishti Sinha, a Computer Science and Engineering student at KIIT, graduating in 2027. I enjoy building practical software applications, exploring backend engineering, and working with AI-powered integrations.
+
+## Tech Stack
+
+- **Languages:** Java, Python, JavaScript, TypeScript, SQL
+- **Frontend:** React.js, Next.js, Tailwind CSS, Framer Motion
+- **Backend:** Spring Boot, FastAPI, REST APIs
+- **Databases:** PostgreSQL, MySQL, Redis, SQLite
+- **AI Integration:** Gemini API, Spring AI, LLM Integration
+- **Tools:** Git, GitHub, Docker, GitHub Actions, Vercel, Render
+
+## Featured Projects
+
+- **DisputeFlow** — UPI dispute triage and proactive detection engine.
+- **SnapLink** — A full-stack application built with React, FastAPI, Redis, and PostgreSQL.
+- **AutoFlow** — A business automation system with REST APIs, validation, and automated testing.
+- **CertiScan** — A deepfake document detection project.
+
+## Portfolio Features
+
+- Responsive, minimal interface
+- Project showcase and detailed project pages
+- Interactive AI-powered chat experience
+- Contact section
+- Experience and technical stack sections
+
+## Run Locally
 
 ```bash
+git clone https://github.com/sriicodes/Portfolio.git
+cd Portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Connect
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **GitHub:** https://github.com/sriicodes
+- **LinkedIn:** https://www.linkedin.com/in/srishtisinha3006/
+- **Email:** srishtiatwork25@gmail.com
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by **Srishti Sinha**.
