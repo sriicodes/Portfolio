@@ -1,0 +1,482 @@
+
+/* =========================================
+   PROJECT DETAIL PAGE
+========================================= */
+
+.project-detail-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 38px 48px 60px;
+  color: #ededed;
+  background: #111111;
+}
+
+.project-detail-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0;
+}
+
+/* =========================================
+   BACK LINK
+========================================= */
+
+.project-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 62px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-back-link:hover {
+  color: #ffffff;
+}
+
+/* =========================================
+   PROJECT HEADER
+========================================= */
+
+.project-detail-header {
+  max-width: 850px;
+  padding-bottom: 48px;
+}
+
+.project-detail-number {
+  margin: 0 0 15px;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+
+.project-detail-header h1 {
+  margin: 0;
+  color: #f1f1f1;
+  font-size: clamp(36px, 4vw, 48px);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -2px;
+}
+
+.project-detail-tagline {
+  margin: 16px 0 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.project-detail-description {
+  max-width: 690px;
+  margin: 18px 0 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   PROJECT LINKS
+========================================= */
+
+.project-detail-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.project-detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ededed;
+  font-size: 12px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.project-detail-link:hover {
+  opacity: 0.6;
+}
+
+/* =========================================
+   COMMON SECTIONS
+========================================= */
+
+.project-detail-section {
+  width: 100%;
+  padding: 42px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.project-section-label {
+  margin: 0 0 17px;
+  color: rgba(255, 255, 255, 0.42);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+}
+
+.project-detail-section h2 {
+  margin: 0;
+  color: #ededed;
+  font-size: 25px;
+  line-height: 1.3;
+  font-weight: 550;
+  letter-spacing: -0.7px;
+}
+
+.project-section-description {
+  max-width: 720px;
+  margin: 14px 0 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PROBLEM AND SOLUTION
+========================================= */
+
+.project-problem-solution {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 45px;
+  margin-top: 35px;
+}
+
+.project-problem-solution h3 {
+  margin: 0 0 12px;
+  color: #ededed;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.project-problem-solution p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.57);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   ARCHITECTURE DIAGRAM — COMPACT SIZE
+========================================= */
+
+.architecture-diagram {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px 0 12px;
+  overflow: hidden;
+}
+
+.architecture-svg {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  overflow: visible;
+  color: #ededed;
+}
+
+.architecture-edges {
+  fill: none;
+}
+
+.architecture-edge {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.1;
+  opacity: 0.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.architecture-nodes {
+  isolation: isolate;
+}
+
+.architecture-svg-node rect {
+  fill: #111111;
+  stroke: currentColor;
+  stroke-width: 0.9;
+  opacity: 0.9;
+}
+
+.architecture-svg-title {
+  fill: currentColor;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.architecture-svg-subtitle {
+  fill: currentColor;
+  font-size: 9px;
+  opacity: 0.6;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .architecture-diagram {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .architecture-svg {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .architecture-diagram {
+    overflow-x: auto;
+  }
+
+  .architecture-svg {
+    width: 100%;
+    min-width: 520px;
+    max-width: none;
+  }
+}
+
+/* =========================================
+   TECHNOLOGY STACK
+========================================= */
+
+.project-tech-list {
+  width: 100%;
+  max-width: 850px;
+  margin-top: 27px;
+}
+
+.project-tech-row {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-tech-row:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-tech-row h3 {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.project-tech-row p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.57);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.project-features-list {
+  max-width: 850px;
+  margin-top: 25px;
+}
+
+.project-feature-row {
+  display: grid;
+  grid-template-columns: 45px minmax(0, 1fr);
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-feature-row:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-feature-number {
+  padding-top: 2px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.project-feature-row h3 {
+  margin: 0 0 8px;
+  color: #ededed;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.project-feature-row p {
+  max-width: 680px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.57);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   EXPLORE SECTION
+========================================= */
+
+.project-explore-section {
+  padding-bottom: 48px;
+}
+
+/* =========================================
+   PROJECT NAVIGATION
+========================================= */
+
+.project-detail-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 28px 0 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.project-navigation-link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #ededed;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.project-navigation-link:hover {
+  opacity: 0.6;
+}
+
+.project-navigation-link > span {
+  color: rgba(255, 255, 255, 0.43);
+  font-size: 10px;
+}
+
+.project-navigation-link strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.project-navigation-link > svg {
+  position: absolute;
+  top: 17px;
+  left: -25px;
+}
+
+.project-navigation-next {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.project-navigation-next > svg {
+  right: -25px;
+  left: auto;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .project-detail-page {
+    padding: 35px 32px 50px;
+  }
+
+  .project-detail-container {
+    max-width: 100%;
+  }
+
+  .project-detail-header {
+    max-width: 100%;
+  }
+
+  .project-problem-solution {
+    gap: 28px;
+  }
+
+  .architecture-svg {
+    min-width: 620px;
+    max-width: 620px;
+  }
+}
+
+@media (max-width: 650px) {
+  .project-detail-page {
+    padding: 28px 22px 40px;
+  }
+
+  .project-back-link {
+    margin-bottom: 45px;
+  }
+
+  .project-detail-header {
+    padding-bottom: 35px;
+  }
+
+  .project-detail-header h1 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+  }
+
+  .project-detail-tagline {
+    font-size: 15px;
+  }
+
+  .project-detail-description {
+    font-size: 13px;
+  }
+
+  .project-detail-section {
+    padding: 32px 0;
+  }
+
+  .project-detail-section h2 {
+    font-size: 22px;
+  }
+
+  .project-problem-solution {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .architecture-diagram {
+    max-width: 100%;
+    margin-top: 24px;
+    overflow-x: auto;
+  }
+
+  .architecture-svg {
+    width: 620px;
+    min-width: 620px;
+    max-width: none;
+  }
+
+  .project-tech-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .project-feature-row {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .project-detail-navigation {
+    gap: 18px;
+  }
+}
