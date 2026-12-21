@@ -4,7 +4,7 @@ import Sidebar from "@/components/Sidebar";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Srishti Sinha | Portfolio",
+  title: "Srishti Sinha",
   description: "Personal portfolio of Srishti Sinha",
 };
 
